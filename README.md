@@ -9,9 +9,10 @@ CosmicWeb is a pipeline for reconstructing the COSMOS-Web large-scale structure 
 
 ## Data Release
 
-The reconstructed density maps and per-galaxy overdensity catalogs are now publicly available via the official COSMOS-Web data release portal:
+The reconstructed density maps and per-galaxy overdensity catalogs are now publicly available via the official COSMOS-Web data release portal and Google Drive:
 
 https://cosmos2025.iap.fr/lss.html
+https://drive.google.com/drive/folders/1FaqB8LKz1Sdrc-vnBJ_cv6pHbGS5rSEJ?usp=sharing
 
 A Jupyter notebook demonstrating how to load and use the released catalog is provided in:  
 `Codes/6-Process_Available_Data.ipynb`
